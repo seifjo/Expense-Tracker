@@ -2,6 +2,18 @@
 
 A complete Flutter expense tracking application with local persistence, beautiful charts, and Material 3 design.
 
+> **On the phone the app is branded Amwaly (أموالي)** with an Arabic interface, bills, installments and backup/restore screens.
+
+## Screenshots
+
+| المعاملات (Transactions) | لوحة الحساب (Dashboard) | الفواتير (Bills) | الإعدادات (Settings) |
+|---|---|---|---|
+| ![Transactions](https://protoflio-khaki.vercel.app/uploads/images/1788302206002-20cqd5.webp) | ![Dashboard](https://protoflio-khaki.vercel.app/uploads/images/1788302206884-0yi79g.webp) | ![Bills](https://protoflio-khaki.vercel.app/uploads/images/1788302206222-6mgde8.webp) | ![Settings](https://protoflio-khaki.vercel.app/uploads/images/1788302206665-2frixh.webp) |
+
+## Build status
+
+No prebuilt APK or release artifact is published for this repository. The app builds from source with the Flutter SDK (`flutter build apk --release`); the `android/`, `ios/`, `web/`, `windows/`, `linux/` and `macos/` targets are all present.
+
 ## Features
 
 ✅ **Transaction Management**
